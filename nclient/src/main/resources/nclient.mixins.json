@@ -1,0 +1,1 @@
+{ "required":true,"package":"dev.nclient.mixin","compatibilityLevel":"JAVA_21","client":["LogoDrawerMixin","TitleScreenMixin","MinecraftClientAccessor","InteractionManagerAccessor","EntityMixin"],"injectors":{"defaultRequire":1} }

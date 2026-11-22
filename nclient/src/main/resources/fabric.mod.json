@@ -1,0 +1,5 @@
+{ "schemaVersion":1,"id":"nclient","version":"${version}","name":"N Client","description":"Modular utility client with ClickGUI and custom title screen.",
+ "authors":["N"],"environment":"client",
+ "entrypoints":{"client":["dev.nclient.NClient"]},
+ "mixins":["nclient.mixins.json"],
+ "depends":{"fabricloader":">=0.16","minecraft":"~1.21.11","java":">=21","fabric-api":"*"} }
